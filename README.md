@@ -2,7 +2,6 @@
 
 Code for the paper
 
-> H. Kaneti, R. Dadi and Purushottama Rao K, "PhysioHybridNet: Causal Fusion of Rhythm and Morphology Conditioned on the Current Beat for Interpatient Arrhythmia Classification," submitted to *IEEE Access*.
 
 PhysioHybridNet labels each heartbeat of an unseen patient while the electrocardiogram (ECG) arrives.
 Every beat becomes one token that joins its waveform with RR interval features normalised to the patient.
